@@ -1,2 +1,4 @@
 Gitの練習をしていきます。
 基本的なGitの練習をします。
+/git add
+/git commit
